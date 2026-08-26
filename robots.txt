@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mantragarage.com/sitemap.xml

@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --garage-red: #E50914;
+    --garage-dark: #0B0C10;
+    --garage-card: #14151A;
+    --garage-border: #22252E;
+}
+
+/* Tipografi Efektleri */
+.logo-tracking {
+    letter-spacing: 0.2em;
+}
+
+/* Glow Vurgu Efekti */
+.glow-effect {
+    box-shadow: 0 0 25px rgba(229, 9, 20, 0.35);
+}
+
+/* Yumuşak Sayfa Geçişi */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Özel Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #0B0C10;
+}
+::-webkit-scrollbar-thumb {
+    background: #22252E;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #E50914;
+}
