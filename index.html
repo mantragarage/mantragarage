@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="tr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO & META ETIKETLERI -->
+    <title>MANTRA GARAGE | Tekirdağ Süleymanpaşa PPF & Seramik Kaplama</title>
+    <meta name="description" content="Tekirdağ Süleymanpaşa'da Mantra Garage güvencesiyle PPF Şeffaf Kaplama, Seramik Kaplama, Boya Koruma, Pasta Cila ve Detaylı Temizlik hizmetleri.">
+    <meta name="keywords" content="Mantra Garage, Mantra, PPF kaplama, Tekirdağ PPF kaplama, Süleymanpaşa seramik kaplama, boya koruma Tekirdağ, oto detaylı temizlik">
+    <meta name="author" content="Mantra Garage">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph (Sosyal Medya Paylaşım Önizlemesi) -->
+    <meta property="og:title" content="MANTRA GARAGE | Premium Detailing & Koruma">
+    <meta property="og:description" content="Tekirdağ Süleymanpaşa'da aracınız için profesyonel PPF kaplama ve seramik koruma studio'su.">
+    <meta property="og:type" content="website">
+
+    <!-- GOOGLE SCHEMA (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AutoRepair",
+      "name": "MANTRA GARAGE",
+      "url": "https://mantragarage.com",
+      "logo": "https://mantragarage.com/assets/logo.jpg",
+      "description": "Tekirdağ Süleymanpaşa PPF Kaplama, Seramik Kaplama, Boya Koruma ve Detaylı Araç Bakımı.",
+      "telephone": "+905400799959",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "100.Yıl Mahallesi, Kıta Sk. No:3 E",
+        "addressLocality": "Süleymanpaşa",
+        "addressRegion": "Tekirdağ",
+        "countryName": "TR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 40.978,
+        "longitude": 27.511
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "09:00",
+        "closes": "19:00"
+      }
+    }
+    </script>
+    
+    <!-- KÜTÜPHANELER -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    
+    <!-- ÖZEL STİL DOSYASI -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-garageDark text-gray-200 font-sans antialiased selection:bg-garageRed selection:text-white overflow-x-hidden">
+
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 w-full bg-garageDark/95 backdrop-blur-md z-50 border-b border-garageBorder transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <a href="#" class="flex items-center">
+                    <img src="assets/logo.jpg" alt="MANTRA GARAGE Tekirdağ Logo" class="h-12 w-auto rounded-md bg-white p-1 shadow-md object-contain border border-gray-200 transition transform hover:scale-105">
+                </a>
+
+                <div class="hidden md:flex space-x-8 text-xs font-bold uppercase tracking-widest">
+                    <a href="#hizmetler" class="hover:text-garageRed transition">Hizmetlerimiz</a>
+                    <a href="#surec" class="hover:text-garageRed transition">Süreç</a>
+                    <a href="#sss" class="hover:text-garageRed transition">S.S.S.</a>
+                    <a href="#iletisim" class="hover:text-garageRed transition">İletişim & Konum</a>
+                </div>
+
+                <div class="flex items-center gap-3">
+                    <a href="https://wa.me/905400799959?text=Merhaba,%20hizmetleriniz%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" 
+                       class="hidden sm:flex bg-garageRed hover:bg-red-700 text-white px-5 py-2.5 rounded-full font-bold text-xs uppercase tracking-wider transition items-center gap-2 shadow-lg hover:shadow-red-600/50">
+                        <i class="fa-brands fa-whatsapp text-base"></i> Randevu Al
+                    </a>
+                    <button id="mobile-menu-btn" class="md:hidden text-white text-2xl p-2 focus:outline-none" aria-label="Menü">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-garageCard border-b border-garageBorder px-6 py-4 space-y-4 text-xs font-bold uppercase tracking-widest">
+            <a href="#hizmetler" class="block hover:text-garageRed transition py-1">Hizmetlerimiz</a>
+            <a href="#surec" class="block hover:text-garageRed transition py-1">Süreç</a>
+            <a href="#sss" class="block hover:text-garageRed transition py-1">S.S.S.</a>
+            <a href="#iletisim" class="block hover:text-garageRed transition py-1">İletişim & Konum</a>
+            <a href="https://wa.me/905400799959?text=Merhaba,%20hizmetleriniz%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" 
+               class="block bg-garageRed text-white text-center py-3 rounded-lg font-bold">
+                WhatsApp İletişim
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="relative pt-44 pb-32 bg-gradient-to-b from-black via-garageDark to-garageDark overflow-hidden border-b border-garageBorder">
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-garageRed/15 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center" data-aos="zoom-in" data-aos-duration="1000">
+            <span class="text-garageRed font-bold tracking-widest text-xs uppercase bg-red-950/40 px-5 py-2 rounded-full border border-red-800/40 inline-block mb-6 shadow-inner animate-pulse">
+                Süleymanpaşa / Tekirdağ • Premium Detailing Studio
+            </span>
+            <h1 class="text-4xl sm:text-6xl md:text-7xl font-black text-white tracking-wider uppercase mb-6 logo-tracking">
+                MANTRA <span class="text-transparent bg-clip-text bg-gradient-to-r from-garageRed via-red-500 to-garageRed">GARAGE</span>
+            </h1>
+            <p class="max-w-3xl mx-auto text-gray-400 text-sm sm:text-base leading-relaxed mb-10 tracking-wide font-light">
+                Tekirdağ’ın Lider Detailing Merkezi: <strong>PPF Şeffaf Kaplama</strong> • <strong>Seramik Kaplama</strong> • <strong>Boya Koruma</strong> • <strong>Pasta Cila</strong> • <strong>Cam Filmi</strong>
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="https://wa.me/905400799959?text=Merhaba,%20fiyat%20bilgisi%20almak%20istiyorum." target="_blank" 
+                   class="bg-garageRed hover:bg-red-700 text-white px-8 py-4 rounded-xl font-bold text-xs uppercase tracking-widest transition duration-300 shadow-lg hover:shadow-red-600/50 flex items-center justify-center gap-3 transform hover:-translate-y-1">
+                    <i class="fa-solid fa-phone"></i> Fiyat & Randevu Al
+                </a>
+                <a href="https://www.instagram.com/mantragarage59/" target="_blank" 
+                   class="bg-garageCard hover:bg-gray-800 border border-garageBorder text-white px-8 py-4 rounded-xl font-bold text-xs uppercase tracking-widest transition duration-300 flex items-center justify-center gap-3 transform hover:-translate-y-1">
+                    <i class="fa-brands fa-instagram text-lg"></i> Instagram @mantragarage59
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- HİZMETLERİMİZ -->
+    <section id="hizmetler" class="py-24 border-b border-garageBorder relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-black text-white uppercase tracking-widest">Hizmetlerimiz</h2>
+                <div class="w-16 h-1 bg-garageRed mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-garageCard p-8 rounded-2xl border border-garageBorder hover:border-garageRed/60 transition-all duration-300 group shadow-lg hover:shadow-[0_0_25px_rgba(229,9,20,0.25)] transform hover:-translate-y-2" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-14 h-14 bg-garageRed/10 text-garageRed rounded-xl flex items-center justify-center text-2xl mb-6 group-hover:bg-garageRed group-hover:text-white transition duration-300">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3 uppercase tracking-wide">PPF Şeffaf Kaplama</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">
+                        Aracınızın kaportasını taş sekmeleri, çizikler ve dış etkenlere karşı koruyan premium şeffaf koruma filmi uygulaması.
+                    </p>
+                </div>
+
+                <div class="bg-garageCard p-8 rounded-2xl border border-garageBorder hover:border-garageRed/60 transition-all duration-300 group shadow-lg hover:shadow-[0_0_25px_rgba(229,9,20,0.25)] transform hover:-translate-y-2" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-14 h-14 bg-garageRed/10 text-garageRed rounded-xl flex items-center justify-center text-2xl mb-6 group-hover:bg-garageRed group-hover:text-white transition duration-300">
+                        <i class="fa-solid fa-gem"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3 uppercase tracking-wide">Seramik Kaplama</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">
+                        Uzun süreli hidrofobik su iticilik, derin parlaklık ve boya yüzeyinde yüksek koruma sağlayan profesyonel seramik işlemi.
+                    </p>
+                </div>
+
+                <div class="bg-garageCard p-8 rounded-2xl border border-garageBorder hover:border-garageRed/60 transition-all duration-300 group shadow-lg hover:shadow-[0_0_25px_rgba(229,9,20,0.25)] transform hover:-translate-y-2" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-14 h-14 bg-garageRed/10 text-garageRed rounded-xl flex items-center justify-center text-2xl mb-6 group-hover:bg-garageRed group-hover:text-white transition duration-300">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3 uppercase tracking-wide">Boya Koruma & Pasta Cila</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">
+                        Kılcal çizikleri ve hare izlerini gidererek araca ilk günkü derin parlaklığını ve pürüzsüzlüğünü yeniden kazandırır.
+                    </p>
+                </div>
+
+                <div class="bg-garageCard p-8 rounded-2xl border border-garageBorder hover:border-garageRed/60 transition-all duration-300 group shadow-lg hover:shadow-[0_0_25px_rgba(229,9,20,0.25)] transform hover:-translate-y-2" data-aos="fade-up" data-aos-delay="400">
+                    <div class="w-14 h-14 bg-garageRed/10 text-garageRed rounded-xl flex items-center justify-center text-2xl mb-6 group-hover:bg-garageRed group-hover:text-white transition duration-300">
+                        <i class="fa-solid fa-spray-can"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3 uppercase tracking-wide">Detaylı İç Temizlik</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">
+                        Koltuk yıkama, tavan, taban ve havalandırma kanallarına kadar anti-bakteriyel ve hijyenik detaylı temizlik.
+                    </p>
+                </div>
+
+                <div class="bg-garageCard p-8 rounded-2xl border border-garageBorder hover:border-garageRed/60 transition-all duration-300 group shadow-lg hover:shadow-[0_0_25px_rgba(229,9,20,0.25)] transform hover:-translate-y-2" data-aos="fade-up" data-aos-delay="500">
+                    <div class="w-14 h-14 bg-garageRed/10 text-garageRed rounded-xl flex items-center justify-center text-2xl mb-6 group-hover:bg-garageRed group-hover:text-white transition duration-300">
+                        <i class="fa-solid fa-sun"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3 uppercase tracking-wide">Cam Filmi Uygulaması</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">
+                        Güneşin zararlı UV ışınlarını engelleyen, araç içi ısı yalıtımı ve sürüş konforu sağlayan kaliteli cam filmleri.
+                    </p>
+                </div>
+
+                <div class="bg-garageCard p-8 rounded-2xl border border-garageBorder hover:border-garageRed/60 transition-all duration-300 group shadow-lg hover:shadow-[0_0_25px_rgba(229,9,20,0.25)] transform hover:-translate-y-2" data-aos="fade-up" data-aos-delay="600">
+                    <div class="w-14 h-14 bg-garageRed/10 text-garageRed rounded-xl flex items-center justify-center text-2xl mb-6 group-hover:bg-garageRed group-hover:text-white transition duration-300">
+                        <i class="fa-solid fa-shower"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3 uppercase tracking-wide">Detaylı Oto Yıkama</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">
+                        pH nötr şampuanlar ve çiziksiz mikrofiber ekipmanlar kullanarak araç boyasına zarar vermeyen hassas yıkama.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- UYGULAMA SÜRECİMİZ -->
+    <section id="surec" class="py-20 border-b border-garageBorder bg-black/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-3xl font-black text-white uppercase tracking-widest">Çalışma Sürecimiz</h2>
+                <div class="w-16 h-1 bg-garageRed mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-garageCard p-8 rounded-2xl border border-garageBorder text-center transform hover:-translate-y-2 transition duration-300" data-aos="fade-right" data-aos-delay="100">
+                    <div class="w-12 h-12 bg-garageRed text-white rounded-full flex items-center justify-center text-lg font-black mx-auto mb-4 shadow-lg shadow-red-600/40">1</div>
+                    <h3 class="text-lg font-bold text-white mb-2 uppercase">Paket Seçimi & Ön İnceleme</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">Sizin seçtiğiniz paket ve özel talepleriniz doğrultusunda aracınızın yüzey durumu detaylıca incelenir ve iş planı oluşturulur.</p>
+                </div>
+
+                <div class="bg-garageCard p-8 rounded-2xl border border-garageBorder text-center transform hover:-translate-y-2 transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-12 h-12 bg-garageRed text-white rounded-full flex items-center justify-center text-lg font-black mx-auto mb-4 shadow-lg shadow-red-600/40">2</div>
+                    <h3 class="text-lg font-bold text-white mb-2 uppercase">Hassas Uygulama</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">Steril garaj ortamında uzman ustalık ve profesyonel ekipmanlarla kaplama ve bakım işlemleri gerçekleştirilir.</p>
+                </div>
+
+                <div class="bg-garageCard p-8 rounded-2xl border border-garageBorder text-center transform hover:-translate-y-2 transition duration-300" data-aos="fade-left" data-aos-delay="300">
+                    <div class="w-12 h-12 bg-garageRed text-white rounded-full flex items-center justify-center text-lg font-black mx-auto mb-4 shadow-lg shadow-red-600/40">3</div>
+                    <h3 class="text-lg font-bold text-white mb-2 uppercase">Kontrol & Teslimat</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed">Son ışık kontrolleri ve yüzey testi tamamlandıktan sonra aracınız ilk günkü parlaklığında teslim edilir.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SIKÇA SORULAN SORULAR -->
+    <section id="sss" class="py-20 border-b border-garageBorder">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl font-black text-white uppercase tracking-widest">Sıkça Sorulan Sorular</h2>
+                <div class="w-16 h-1 bg-garageRed mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="space-y-4" data-aos="zoom-in-up">
+                <div class="bg-garageCard border border-garageBorder rounded-xl overflow-hidden transition hover:border-garageRed/50">
+                    <button class="faq-btn w-full p-5 text-left text-sm font-bold text-white flex justify-between items-center">
+                        <span>PPF Kaplama İşlemi Ne Kadar Sürer?</span>
+                        <i class="fa-solid fa-chevron-down text-garageRed transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden p-5 pt-0 text-xs text-gray-400 leading-relaxed border-t border-garageBorder/40">
+                        Aracın tamamının veya bölgesel kaplanmasına bağlı olarak işlem ortalama 4 ila 7 iş günü arasında titizlikle tamamlanmaktadır.
+                    </div>
+                </div>
+
+                <div class="bg-garageCard border border-garageBorder rounded-xl overflow-hidden transition hover:border-garageRed/50">
+                    <button class="faq-btn w-full p-5 text-left text-sm font-bold text-white flex justify-between items-center">
+                        <span>Seramik Kaplama Aracı Çiziklerden Korur mu?</span>
+                        <i class="fa-solid fa-chevron-down text-garageRed transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden p-5 pt-0 text-xs text-gray-400 leading-relaxed border-t border-garageBorder/40">
+                        Seramik kaplama kılcal çiziklere, UV ışınlarına ve kuş pisliği gibi kimyasal etkenlere karşı koruma sağlar. Derin darbe ve taş çizikleri için PPF Kaplama önerilir.
+                    </div>
+                </div>
+
+                <div class="bg-garageCard border border-garageBorder rounded-xl overflow-hidden transition hover:border-garageRed/50">
+                    <button class="faq-btn w-full p-5 text-left text-sm font-bold text-white flex justify-between items-center">
+                        <span>Randevu Almam Gerekiyor mu?</span>
+                        <i class="fa-solid fa-chevron-down text-garageRed transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-content hidden p-5 pt-0 text-xs text-gray-400 leading-relaxed border-t border-garageBorder/40">
+                        Kalite ve zaman yönetimini korumak adına tüm koruma ve detailing uygulamalarımız randevu sistemi ile gerçekleştirilmektedir.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- İLETİŞİM & HARİTA -->
+    <section id="iletisim" class="py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <h2 class="text-3xl font-black text-white uppercase tracking-widest mb-6">İletişim & Konum</h2>
+                    <p class="text-gray-400 text-sm mb-8 leading-relaxed">
+                        Aracınıza özel Detailing ve Koruma paketlerimiz için dükkanımızı ziyaret edebilir veya iletişim hatlarımızdan doğrudan bize ulaşabilirsiniz.
+                    </p>
+
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-garageRed/10 text-garageRed rounded-xl flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm uppercase tracking-wider mb-1">Adresimiz</h4>
+                                <p class="text-gray-400 text-xs">100.Yıl Mahallesi, Kıta Sk. No:3 E, Süleymanpaşa / Tekirdağ</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-garageRed/10 text-garageRed rounded-xl flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm uppercase tracking-wider mb-1">Telefon / WhatsApp</h4>
+                                <a href="tel:05400799959" class="text-gray-400 text-xs hover:text-garageRed transition">0540 079 99 59</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-garageRed/10 text-garageRed rounded-xl flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-brands fa-instagram"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm uppercase tracking-wider mb-1">Instagram</h4>
+                                <a href="https://www.instagram.com/mantragarage59/" target="_blank" class="text-gray-400 text-xs hover:text-garageRed transition">@mantragarage59</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="h-96 rounded-2xl overflow-hidden border border-garageBorder shadow-2xl" data-aos="fade-left">
+                    <iframe 
+                        src="https://maps.google.com/maps?q=100.+Y%C4%B1l+Mahallesi,+K%C4%B1ta+Sk.+No:3+E,+S%C3%BCleymanpa%C3%9Fa/Tekirda%C4%9F&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-8 border-t border-garageBorder bg-black text-center text-gray-500 text-xs uppercase tracking-widest">
+        <div class="max-w-7xl mx-auto px-4">
+            <p>© MANTRA GARAGE 59 - Tüm Hakları Saklıdır.</p>
+        </div>
+    </footer>
+
+    <!-- CANLI WHATSAPP BUTONU -->
+    <a href="https://wa.me/905400799959?text=Merhaba,%20hizmetleriniz%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" 
+       class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-2xl z-50 transition transform hover:scale-110 animate-pulse" aria-label="WhatsApp İletişim">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
